@@ -9,7 +9,7 @@ Desenvolvedor **full-stack** em Manaus (AM). No front-end, trabalho com **React,
 <sub>🌎 Full-stack developer based in Manaus, Brazil. React, Next.js, Angular and TypeScript on the front end; Node.js and Python (Django, Flask) on the back end. Open to remote work.</sub>
 
 <div align="center" style="margin-top:30px;">
-   <a href="https://www.linkedin.com/in/peterson-brito-048380149/" target="_blank">
+   <a href="https://www.linkedin.com/in/peterson-brito-dev/" target="_blank">
       <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
    </a>
    <a href="https://github.com/PetBr1995" target="_blank">
