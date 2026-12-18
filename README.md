@@ -20,13 +20,10 @@ Desenvolvedor **full-stack** em Manaus (AM). No front-end, trabalho com **React,
    </a>
 </div>
 
-## Estatísticas 📊
+## Linguagens 📊
 
 <div align="center">
-  <img height="170" src="./profile/stats.svg" alt="Estatísticas do GitHub" />
   <img height="170" src="./profile/top-langs.svg" alt="Linguagens mais usadas" />
-  <br />
-  <img src="https://streak-stats.demolab.com?user=PetBr1995&theme=merko&hide_border=true" alt="Sequência de contribuições" />
 </div>
 
 ## Projetos em destaque
