@@ -20,6 +20,15 @@ Desenvolvedor **full-stack** em Manaus (AM). Trabalho com **React, Next.js e Typ
    </a>
 </div>
 
+## Estatísticas 📊
+
+<div align="center">
+  <img height="170" src="./profile/stats.svg" alt="Estatísticas do GitHub" />
+  <img height="170" src="./profile/top-langs.svg" alt="Linguagens mais usadas" />
+  <br />
+  <img src="https://streak-stats.demolab.com?user=PetBr1995&theme=merko&hide_border=true" alt="Sequência de contribuições" />
+</div>
+
 ## Projetos em destaque
 
 | Projeto | O que é | Stack |
@@ -53,5 +62,8 @@ Desenvolvedor **full-stack** em Manaus (AM). Trabalho com **React, Next.js e Typ
 </div>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/PetBr1995/PetBr1995/output/github-contribution-grid-snake-dark.svg" alt="Snake animation dark" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PetBr1995/PetBr1995/output/github-contribution-grid-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/PetBr1995/PetBr1995/output/github-contribution-grid-snake.svg" alt="Animação da cobrinha nas contribuições" />
+  </picture>
 </p>
