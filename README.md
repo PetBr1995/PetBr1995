@@ -37,10 +37,6 @@ Desenvolvedor **full-stack** em Manaus (AM). Trabalho com **React, Next.js e Typ
 | [specguard](https://github.com/PetBr1995/specguard) | CLI que detecta diferenças entre a spec e o código e quebra o CI quando falta algo | TypeScript · Jest |
 | [robo-scraping-concursos](https://github.com/PetBr1995/robo-scraping-concursos) | Monitor de concursos públicos com alertas no Telegram | Python · BeautifulSoup · GitHub Actions |
 | [robo-scraping](https://github.com/PetBr1995/robo-scraping) | Monitor de editais da UFAM com alertas no Telegram | Python · BeautifulSoup · GitHub Actions |
-| [app-financeiro-backend](https://github.com/PetBr1995/app-financeiro-backend) | API do SaaS de finanças pessoais, em camadas, com JWT, migrations e Swagger | Python · Flask · SQLAlchemy |
-| [app-financeiro-frontend](https://github.com/PetBr1995/app-financeiro-frontend) | Cliente web do mesmo SaaS, consumindo a API | Next.js · TypeScript |
-| [gerenciador-tarefas-api](https://github.com/PetBr1995/gerenciador-tarefas-api) | API REST de tarefas com testes | .NET 8 · EF Core · xUnit |
-| [AppDiaconato-FrontEnd](https://github.com/PetBr1995/AppDiaconato-FrontEnd) | App mobile de gestão do diaconato | React Native · Expo |
 
 <div align="center" style="margin: 0 40px;">
   <h2>Tecnologias 💻</h2>
