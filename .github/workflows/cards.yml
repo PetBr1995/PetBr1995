@@ -27,7 +27,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2
         with:
           card: top-langs
-          options: username=PetBr1995&layout=compact&langs_count=6&theme=merko&hide_border=true
+          options: username=PetBr1995&layout=compact&langs_count=6&theme=merko&hide_border=true&exclude_repo=app-financeiro-backend
           path: profile/top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: "true"
