@@ -34,6 +34,7 @@ Desenvolvedor **full-stack** em Manaus (AM). Trabalho com **React, Next.js e Typ
 | Projeto | O que é | Stack |
 | --- | --- | --- |
 | [condoflow](https://github.com/PetBr1995/condoflow) | SaaS de gestão condominial com portaria por reconhecimento facial | Angular · Django · OpenCV |
+| [specguard](https://github.com/PetBr1995/specguard) | CLI que detecta diferenças entre a spec e o código e quebra o CI quando falta algo | TypeScript · Jest |
 | [robo-scraping-concursos](https://github.com/PetBr1995/robo-scraping-concursos) | Monitor de concursos públicos com alertas no Telegram | Python · BeautifulSoup · GitHub Actions |
 | [robo-scraping](https://github.com/PetBr1995/robo-scraping) | Monitor de editais da UFAM com alertas no Telegram | Python · BeautifulSoup · GitHub Actions |
 | [app-financeiro-backend](https://github.com/PetBr1995/app-financeiro-backend) | API do SaaS de finanças pessoais, em camadas, com JWT, migrations e Swagger | Python · Flask · SQLAlchemy |
