@@ -1,12 +1,12 @@
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&color=00F728&center=true&vCenter=true&width=700&lines=Ol%C3%A1%2C+eu+sou+Peterson;Full-Stack+Developer;React+%7C+Next.js+%7C+Node.js+%7C+Python" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&color=00F728&center=true&vCenter=true&width=700&lines=Ol%C3%A1%2C+eu+sou+Peterson;Full-Stack+Developer;React+%7C+Angular+%7C+Node.js+%7C+Python" alt="Typing SVG" />
 </div>
 
 ### Olá 👋
 
-Desenvolvedor **full-stack** em Manaus (AM). Trabalho com **React, Next.js e TypeScript** no front-end e **Node.js, Python e Flask** no back-end, com foco em SPAs, APIs REST bem estruturadas e boas práticas de UI/UX. Formado em Análise e Desenvolvimento de Sistemas e cursando Técnico em Desenvolvimento Web na FPF Tech.
+Desenvolvedor **full-stack** em Manaus (AM). No front-end, trabalho com **React, Next.js, Angular e TypeScript**; no back-end, com **Node.js e Python (Django e Flask)**. Gosto de construir produtos completos e automações: de um SaaS de gestão condominial a ferramentas de linha de comando e robôs que monitoram editais e concursos. Formado em Análise e Desenvolvimento de Sistemas e cursando Técnico em Desenvolvimento Web na FPF Tech.
 
-<sub>🌎 Full-stack developer based in Manaus, Brazil. React / Next.js / TypeScript on the front end, Node.js and Python / Flask on the back end. Open to remote work.</sub>
+<sub>🌎 Full-stack developer based in Manaus, Brazil. React, Next.js, Angular and TypeScript on the front end; Node.js and Python (Django, Flask) on the back end. Open to remote work.</sub>
 
 <div align="center" style="margin-top:30px;">
    <a href="https://www.linkedin.com/in/peterson-brito-048380149/" target="_blank">
@@ -49,11 +49,13 @@ Desenvolvedor **full-stack** em Manaus (AM). Trabalho com **React, Next.js e Typ
 <img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />
 <img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" />
 <img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" />
+<img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angular/angular-original.svg" alt="Angular" />
 <img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" />
 <img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/materialui/materialui-original.svg" />
 <img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" />
 <img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" />
 <img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />
+<img height="45" src="https://cdn.simpleicons.org/django/44B78B" alt="Django" />
 <img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" />
 <img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" />
 
