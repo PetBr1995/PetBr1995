@@ -2,8 +2,6 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&color=00F728&center=true&vCenter=true&width=700&lines=Ol%C3%A1%2C+eu+sou+Peterson;Full-Stack+Developer;React+%7C+Angular+%7C+Node.js+%7C+Python" alt="Typing SVG" />
 </div>
 
-### Olá 👋
-
 Desenvolvedor **full-stack** em Manaus (AM). No front-end, trabalho com **React, Next.js, Angular e TypeScript**; no back-end, com **Node.js e Python (Django e Flask)**. Gosto de construir produtos completos e automações: de um SaaS de gestão condominial a ferramentas de linha de comando e robôs que monitoram editais e concursos. Formado em Análise e Desenvolvimento de Sistemas e cursando Técnico em Desenvolvimento Web na FPF Tech.
 
 <sub>🌎 Full-stack developer based in Manaus, Brazil. React, Next.js, Angular and TypeScript on the front end; Node.js and Python (Django, Flask) on the back end. Open to remote work.</sub>
