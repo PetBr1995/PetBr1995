@@ -33,7 +33,7 @@ Desenvolvedor **full-stack** em Manaus (AM). No front-end, trabalho com **React,
 | [condoflow](https://github.com/PetBr1995/condoflow) | SaaS de gestão condominial com portaria por reconhecimento facial · [Demo](https://condoflow-frontend-7e4z.onrender.com) | Angular · Django · OpenCV |
 | [specguard](https://github.com/PetBr1995/specguard) | CLI e GitHub Action que detectam diferenças entre a spec e o código e quebram o CI quando falta algo | TypeScript · Jest · GitHub Actions |
 | [robo-scraping-concursos](https://github.com/PetBr1995/robo-scraping-concursos) | Monitor de concursos públicos com alertas no Telegram | Python · BeautifulSoup · GitHub Actions |
-| [painel-adm-digital-educa](https://github.com/PetBr1995/painel-adm-digital-educa) | Painel administrativo da plataforma Digital Educa para gestão de vídeos, instrutores e alunos | React · JavaScript |
+| [robo-scraping](https://github.com/PetBr1995/robo-scraping) | Monitor de editais e portais da UFAM / pós-graduação com alertas no Telegram | Python · BeautifulSoup · GitHub Actions |
 
 <div align="center" style="margin: 0 40px;">
   <h2>Tecnologias 💻</h2>
