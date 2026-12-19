@@ -34,8 +34,6 @@ Desenvolvedor **full-stack** em Manaus (AM). No front-end, trabalho com **React,
 | [specguard](https://github.com/PetBr1995/specguard) | CLI e GitHub Action que detectam diferenças entre a spec e o código e quebram o CI quando falta algo | TypeScript · Jest · GitHub Actions |
 | [robo-scraping-concursos](https://github.com/PetBr1995/robo-scraping-concursos) | Monitor de concursos públicos com alertas no Telegram | Python · BeautifulSoup · GitHub Actions |
 | [painel-adm-digital-educa](https://github.com/PetBr1995/painel-adm-digital-educa) | Painel administrativo da plataforma Digital Educa para gestão de vídeos, instrutores e alunos | React · JavaScript |
-| [lp-doces-pietra](https://github.com/PetBr1995/lp-doces-pietra) | Landing page de confeitaria artesanal com pedido de orçamento via WhatsApp · [Demo](https://lp-doces-pietra.netlify.app/) | Next.js · TypeScript · Tailwind CSS |
-| [newPortfolio](https://github.com/PetBr1995/newPortfolio) | Portfólio interativo com tema HUD/sci-fi · [Demo](https://devpetersonbrito.netlify.app) | Next.js · React · Tailwind CSS |
 
 <div align="center" style="margin: 0 40px;">
   <h2>Tecnologias 💻</h2>
